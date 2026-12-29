@@ -71,7 +71,7 @@ console.log(result);
 
 
 
-// let and const both are block scoped , jsut like c++
+// let and const both are block scoped , jsut like in c++
 
 
 
@@ -79,8 +79,26 @@ console.log(result);
 
 let arr=[1,2,3,"saim","here"];
 
+
+arr.push("appended");   // just like append
+
+arr.pop()     // will remove the last element
+
+arr.unshift("add_at_start");  // add at start
+arr.shift()     // remove from start
+
 for (let i=0; i < arr.length ;i++){    // function to get the length
-    console.log(arr[i]);
+    console.log(arr[i]);                                              // looping through and printing
 }
+
+for (let i of arr){
+    console.log(i);              // like python we can directly map on the array with ( "of" )
+}
+
+console.log(arr.includes("saim"));     // return true or false , depending on if the element exists in the array
+console.log(arr.indexOf("saim"));      // returns the index of saim element if it exists
+
+
+
 
 
