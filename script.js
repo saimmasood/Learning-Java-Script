@@ -98,6 +98,54 @@ for (let i of arr){
 console.log(arr.includes("saim"));     // return true or false , depending on if the element exists in the array
 console.log(arr.indexOf("saim"));      // returns the index of saim element if it exists
 
+let pointing_arr =arr;          // didn't create a cope but pointer to the existing array
+
+let copy_arr=[...arr];           // creates a copy , will not refrence to existing array
+copy_arr[0]="first_elememt";      // will only change the copy not the original
+
+
+
+// ---------------------------------JS Objects-----------------------------------------------------------
+
+
+
+
+
+
+
+let student={
+    name:"saim",
+    age:20,
+    department:"computer science"
+};
+
+//    accessing elements of object
+
+console.log(student.name);
+console.log(student.department);
+
+
+// can also use the python way
+
+console.log(student["name"]);
+console.log(student["department"]);
+
+
+// then whats the difference?
+
+// difference comes when the ( key ) is present in some other variable
+
+let name_key="name";
+
+console.log(student[name_key]);    // but student.name_key   will look for the key/property literraly named (name_key) which doesn't exist
+
+
+
+student.cgpa=3.58;       // adds an element if already not present
+student.age=20.5;      // updates an element if already present
+
+delete student.cgpa;     // deletes an element
+
 
 
 
