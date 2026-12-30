@@ -286,5 +286,43 @@ updated_s={
 
 // ------------------rest operators--------------------------
 
+//- Spread: Expands elements or properties.
+//- Rest: Collects multiple elements or properties into one variable.
+
+
+
+
+function sum1(...s){
+    let sum=0
+    for (let i of s){
+        
+        sum+=i
+    
+    }
+    return sum
+}
+
+
+let result1=sum1(1,2,3,4);
+let result2=sum1(1,2,3,4,5,6);
+
+console.log(result1,result2);
+
+
+
+let arroy=[1,2,3,4,5];
+
+let [a_var,b_var,...t]=arroy;              // rest operator in array destructing
+
+temp={
+    name:"saim",
+    roll:1010
+};
+
+let {...te}=temp;      // rest operators in object destructing but it will get the values as well as keys
+
+
+
+
 
 
