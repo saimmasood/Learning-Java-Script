@@ -232,3 +232,59 @@ account.deposit(50);
 
 
 
+
+
+// -----------------------------objects destructing---------------------------------
+
+let{holder_name,balance}=account;
+
+console.log(holder_name)
+
+// to get the variables of your desired names
+
+let {holder_name:saim_account,balance:b} =account;
+console.log(saim_account);
+
+
+// destructing array
+let destructing_array=[1,2,3];
+let [aa,ab,ac]=destructing_array;
+
+
+console.log(aa,ab,ac)
+
+let [xx,,zz]=destructing_array;       // skipping elements
+
+
+
+
+//-----------------------------spread operator---------------------
+
+
+let copy_arr1=[...arr];           // creates a copy , will not refrence to existing array
+
+let arr1=[1,2,3];
+let arr2=[4,5,6];
+
+let copy_both=[...arr1,...arr2]     // will add both and copies them to the copy_both
+
+
+// spread operator can be used everywhere like where you want some other things shallow copy like this:
+
+s={
+    name:"saim",
+    age:20
+}
+
+updated_s={
+    ...s,
+    department:cs
+};
+
+
+
+
+// ------------------rest operators--------------------------
+
+
+
