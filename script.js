@@ -148,5 +148,87 @@ delete student.cgpa;     // deletes an element
 
 
 
+let nested_student_object={
+    name:"saim",
+    degree:"CS",
+    semester:5,
+
+    university:{
+        name:"UCP",
+        campus:"lahore campus"
+    }
+
+};
+
+
+console.log(nested_student_object.name);
+console.log(nested_student_object.university.name);        // tracing the path to print the nested name
+
+console.log(nested_student_object["university"]["name"]);    
+
+
+
+
+
+
+
+
+// array containing objects
+
+
+let students_array=[
+    {
+        name:"saim",
+        age:20,
+        semester:5
+    },
+    {
+        name:"mueez",
+        age:22,
+        semester:5
+    },
+    {
+        name:"tayyab",
+        age: 21,
+        semester: 5
+    },
+    
+    {
+        name:"usman",
+        age:19,
+        semester:3
+    }
+];
+
+
+for (let s of students_array){
+    console.log(s.name);
+    console.log(s.age);
+    console.log(s.semester);
+};
+
+// or 
+
+for (let i=0;i<students_array.length;i++){
+    console.log(students_array[i].name);
+     console.log(students_array[i].age);
+     console.log(students_array[i].semester);
+};
+
+
+
+
+account={
+    holder_name:"Saim Masood",
+    balance:0,
+
+    deposit:function(amount){
+        this.balance=this.balance+=amount;
+        console.log("New Balance",this.balance);
+    }
+};
+
+account.deposit(50);
+
 
 
