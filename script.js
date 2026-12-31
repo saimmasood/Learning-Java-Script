@@ -495,7 +495,139 @@ console.log(new_num)
                          // In actual React applications, you should generally give each mapped element a unique key:
 
 
-                         
+
+// filter() is used to get specific elements from the array based on condition
+
+let filtered_num =num.filter(function(n){
+    return n%2===0;                               // filtered_num will get only even values
+
+});
+
+
+
+// filtering objects
+let st = [
+    { name: "Ali", marks: 85 },
+    { name: "Ahmed", marks: 45 },
+    { name: "Saim", marks: 90 },
+    { name: "Usman", marks: 55 }
+];
+
+let passedStudents = st.filter(function(s) {
+    return s.marks >= 50;
+});
+
+console.log(passedStudents);
+
+
+
+// find() will return the first element satisfying the condition
+
+let first_find =num.find(function(f){
+    return f>3;                            // will return 4 as out num was [1,2,3,4,5]
+});
+
+
+
+// ------------find with objects----------
+let users = [
+    { id: 1, name: "Ali" },
+    { id: 2, name: "Ahmed" },
+    { id: 3, name: "Saim" }
+];
+
+let student_result = users.find(function(user) {
+    return user.id === 2;
+});
+
+console.log(student_result);
+
+
+
+
+//-------------------------reduce() what if you want to combine all elements of an array into a single value?
+
+
+let price=[10,20,30,100,200]
+
+let totol_price=price.reduce(function(total,element){
+    return total+element;
+},0);           // 0 is the initial value of the accumulator (accumulative result)
+
+
+
+
+
+
+
+//--------------------------------------modules-------------------------------------
+
+
+
+
+
+// export {function_name};
+// import {function_name} from "./path"
+
+// export default function_name;
+// import function_name_of_will from "./path";
+
+
+
+
+//----------------------------------------------DOM (document object model)--------------------------------
+
+
+// whnever an html page is loaded ,the browser takes the html as a tree like structure ,js dom can manipulate this structure
+//JavaScript can use the DOM to:
+//- Change HTML content.
+//- Change CSS styles.
+//- Add or remove elements.
+//- Respond to user actions. 
+
+let heading=document.getElementById("heading")      // it will get the element itself i.e h1
+heading.innerHTML="Maniputed by js in two steps"
+
+document.getElementById("heading").innerHTML="manipulated by js directly"
+
+//• Use textContent by default whenever you are reading or inserting plain text, especially if the text comes from user input.
+//• Use innerHTML only when you intentionally need to inject HTML structure from a trusted source
+
+
+
+//<div id="box">Hello <strong>World</strong></div>
+
+let box = document.getElementById("box");
+
+console.log(box.innerHTML);   // Output: "Hello <strong>World</strong>"
+console.log(box.textContent); // Output: "Hello World"
+
+
+// Renders bold text on the page
+box.innerHTML = "<em>Hi there!</em>"; 
+
+// Displays the literal tags as plain text: <em>Hi there!</em>
+box.textContent = "<em>Hi there!</em>"; 
+
+
+
+
+//-------------------------------changing css------------------------------
+heading.style.backgroundColor="blue";
+heading.style.marginTon="10px";
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
