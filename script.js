@@ -617,6 +617,8 @@ heading.style.backgroundColor="blue";
 heading.style.marginTon="10px";
 
 
+heading.style.padding="10px";
+
 
 
 
