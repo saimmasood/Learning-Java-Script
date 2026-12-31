@@ -354,3 +354,153 @@ function fileDownloaded() {
 }
 
 downloadFile(fileDownloaded);
+
+
+
+// ------------------functional component------------------------------
+
+function App() {
+    var age = 20;
+
+    return (
+        <div>
+            <h1>My Profile</h1>
+            <p>Age: {age}</p>
+        </div>
+    );
+}
+
+function  A(){
+    return (
+        <div>
+            <App/>
+        </div>
+    )
+}
+
+
+
+
+//- Props: Data that a component receives from another component.
+//- State: Data that a component manages internally and can change.
+
+
+
+// function Student(props) {
+//     return (
+//         <div>
+//             <h2>{props.name}</h2>
+//             <p>Age: {props.age}</p>
+//         </div>
+//     );
+// }
+
+// function App() {
+//     return (
+//         <div>
+//             <Student name="Ali" age={20} />
+//             <Student name="Ahmed" age={21} />
+//             <Student name="Saim" age={20} />
+//         </div>
+//     );
+// }
+
+
+
+// function Student(props){
+//     return(
+//         <div>
+//             <h1>{props.name}</h1>
+//             <p>{props.age}</p>
+//         </div>
+
+//     )
+// }
+
+// function App(){
+//     return(
+
+//         <div>
+//             <Student name="saim" age={20}/>
+//             <Student name="Masood" age={55}/>
+//         </div>
+//     )
+// }
+
+
+
+
+
+
+//--------------------------------------------------------array methods--------------------------------------------------------
+
+
+// foreach()            like we were using loops to print arrays , it can be done with foreach()
+
+let numbers=[1,2,3,4,5]
+
+numbers.forEach(function(n){       // function(n)   , n=current element
+                                  //A callback function that receives the current element.
+    console.log(n);
+
+});
+
+
+let numbers2=[1,2,3,4,5]
+
+numbers2.forEach(function(n,i){       // function(n)   , n=current element      , i = index of current element , can also add third argument which will then store current array
+                                  
+    console.log(n," at index: ",i);
+
+});
+
+
+
+//-------------array methods with object ,arrays of object--------------
+
+
+let students = [
+    { name: "Ali", age: 20 },
+    { name: "Ahmed", age: 21 },
+    { name: "Saim", age: 20 }
+];
+
+students.forEach(function(student) {
+    console.log(student.name);
+});
+
+
+
+
+
+// foreach() vs map()         
+// foreach()  Used when you want to perform an operation on each element like (console.log(n*2)). But forEach() itself does not return a new array.  
+
+// map()   Used when you want to transform every element and create a new array.
+
+
+let num=[1,2,3,4,5]
+
+let new_num =num.map(function(n){
+    return n*2;    
+});
+
+console.log(new_num)
+
+
+//   {students.map(function(student, index) {
+//    return <h2 key={index}>{student}</h2>;
+//  })}
+//})}                       For real data, a stable unique student ID is preferable to the array index.
+                         // In actual React applications, you should generally give each mapped element a unique key:
+
+
+                         
+
+
+
+
+
+
+
+
