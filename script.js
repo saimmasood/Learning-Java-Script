@@ -325,4 +325,32 @@ let {...te}=temp;      // rest operators in object destructing but it will get t
 
 
 
+//---------------------------------callbacks----------------------------------------------
 
+
+function name(){
+    print("Saim\n")
+};
+
+function abusing(callback){
+    console.log("Bullshit")
+    callback();
+};
+
+abusing(name);
+
+
+
+
+// example
+function downloadFile(callback) {
+    console.log("Downloading file...");
+
+    callback();
+}
+
+function fileDownloaded() {
+    console.log("Download completed!");
+}
+
+downloadFile(fileDownloaded);
