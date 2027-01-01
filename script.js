@@ -682,6 +682,56 @@ image.alt = "New picture";
 
 
 
+//------------------------adding and removing css classes-----------------
+
+
+let changing_class = document.getElementById("heading");
+
+changing_class.classList.add("highlight");
+
+
+// Method	Purpose
+// add()	Adds a class
+// remove()	Removes a class
+// toggle()	Adds the class if absent; removes it if present
+// contains()	Checks whether the class exists
+
+
+//Instead of manually changing the background, text, buttons, and other elements individually, 
+// JavaScript can toggle a CSS class on a parent element. CSS handles the appearance.
+
+
+heading.classList.add("highlight");
+
+heading.classList.remove("highlight");
+
+heading.classList.toggle("highlight");
+
+console.log(heading.classList.contains("highlight"));
+
+
+
+
+
+
+
+
+
+
+//---------------------------------------creating elements (i.e paragraphs etc)------------------
+
+
+let para=document.createElement("pragraph");
+
+para.textContent="paragraph created by js dom";
+
+document.body.appendChild("para");
+
+
+
+
+
+
 
 
 
