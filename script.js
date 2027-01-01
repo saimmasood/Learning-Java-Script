@@ -623,11 +623,59 @@ heading.style.padding="10px";
 
 
 
+//------------------------getting element by class--------
+
+let class1=document.getElementsByClassName("box");
+
+console.log(class1[0]);
+console.log(class1[1]);
+console.log(class1[2]);
+
+class1[0].innerHTML="box1 by js";
+
+
+//-----------------------------getting element by tag name-----
+
+let tag=document.getElementsByTagName("div")      // it will select all the divs
+
+
+
+//----------by query selector , which will select elements by css selectors given id ,class etc
+
+document.querySelector("#heading");             // will return only the first matching
+document.querySelectorAll(".box")                 // will return all the matching, accessed by indexes
 
 
 
 
 
+//A useful detail: getElementsByClassName() and getElementsByTagName() return live collections. 
+// querySelectorAll() returns a static NodeList like a photo graph , when the pages update(by you or any mean,an element is added or deleted)
+// the change is not updated in it , unless the query runs again
+
+
+
+
+
+
+// chaning the attributes of elemets by js
+
+
+let image=document.getElementById("photo");
+let image_source=image.getAttribute("src");
+
+console.log(image_source);          // output = old.jpg
+
+image.setAttribute("src","new.jpg");         // change the attribute value
+
+image.removeAttribute("alt");              // remove the attribue entirely
+
+
+
+// can also do this with normal attribues
+
+image.src = "new.jpg";
+image.alt = "New picture";
 
 
 
